@@ -20,3 +20,8 @@ I am gonna:
 - Most likely avoid using google.com
 
 If you are not gonna listen, I'll change it.
+
+
+<img width="447" height="447" alt="images (1)" src="https://github.com/user-attachments/assets/854f2a4a-fe4b-4827-83ee-266c299a3cb5" />
+
+nah i will still use chrome
